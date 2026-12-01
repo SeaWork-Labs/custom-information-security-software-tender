@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "定制化信息安全软件招投标商机"
+display_name_en: "Custom Information Security Software Tender Search"
+short_description: "搜索定制化信息安全软件招中标并标注证据"
+description: "搜索定制化信息安全软件公告，区分标准产品与纯安全服务并保留依据。"
+default_prompt: "使用 $custom-information-security-software-tender 搜索定制化信息安全软件招投标商机，默认合并招标和中标首页并保留原文依据。"
+examples_zh:
+  - "查全国近30天定制化信息安全软件的招标和中标公告，先展示第一页。"
+  - "查广东近30天定制化信息安全软件招标公告，标明定制和安全软件的匹配依据。"
+  - "核验我提供的公告，区分定制化信息安全软件与标准软件采购或纯安全服务。"
+examples_en:
+  - "Find nationwide customized information security software tenders and awards from the last 30 days, starting with page one."
+  - "Find Guangdong customized information security software tenders from the last 30 days, with matching evidence."
+  - "Review my notice and distinguish customized information security software from standard software purchases or security services."
+interface:
+  display_name: "定制化信息安全软件招投标商机"
+  short_description: "搜索定制化信息安全软件招中标并标注证据"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $custom-information-security-software-tender 搜索定制化信息安全软件招投标商机，默认合并招标和中标首页并保留原文依据。"
